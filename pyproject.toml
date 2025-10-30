@@ -1,0 +1,19 @@
+[project]
+name = "code-critic"
+version = "0.1.0"
+description = "A simple and funny MCP server for code reviews for turorial purposes."
+readme = "README.md"
+authors = [
+    { name = "Peter Volgyesi", email = "peter.volgyesi@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "mcp[cli]>=1.19.0",
+]
+
+[project.scripts]
+code-critic = "code_critic.mcp_server:main"
+
+[build-system]
+requires = ["uv_build>=0.9.5,<0.10.0"]
+build-backend = "uv_build"

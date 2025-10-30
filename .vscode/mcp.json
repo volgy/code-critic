@@ -1,0 +1,10 @@
+{
+	"servers": {
+		"code-critic": {
+			"type": "stdio",
+			"command": "uv",
+			"args": ["run", "--directory", "/Users/volgy/git/volgy/code-critic", "-q", "code-critic"],
+		}
+	},
+	"inputs": []
+}
